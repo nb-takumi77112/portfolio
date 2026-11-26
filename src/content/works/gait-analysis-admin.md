@@ -9,7 +9,7 @@ teamSize: 3
 category: 業務システム
 tech: [Next.js, React, TypeScript, Tailwind CSS, Chart.js, AWS Lambda（Python）, API Gateway, DynamoDB, S3, Cognito]
 thumbnail: ../../assets/works/gait-analysis-admin.png
-thumbnailAlt: 歩行中の関節の動きを解析する様子と、計測データを管理画面で確認する医療スタッフ
+thumbnailAlt: 歩行中の関節の動きを AI で解析する様子と、関節角度・股関節の累積負荷・歩行の推移比較を管理画面で確認する医療スタッフ
 ---
 
 ## 概要
