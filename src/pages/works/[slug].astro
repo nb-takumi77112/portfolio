@@ -2,7 +2,7 @@
 import { render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Thumbnail from '../../components/Thumbnail.astro';
-import { getWorks, formatPeriod, type Work } from '../../lib/works';
+import { getWorks, type Work } from '../../lib/works';
 import { url } from '../../lib/url';
 
 export async function getStaticPaths() {
@@ -44,7 +44,6 @@ const d = work.data;
     </div>
 
     <dl class="facts">
-      <div><dt>期間</dt><dd>{formatPeriod(d.start, d.end)}</dd></div>
       <div><dt>業界</dt><dd>{d.domain}</dd></div>
       <div><dt>役割</dt><dd>{d.role}</dd></div>
       {d.teamSize && <div><dt>体制</dt><dd>{d.teamSize}名</dd></div>}
