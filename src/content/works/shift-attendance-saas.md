@@ -8,8 +8,8 @@ role: フルスタックエンジニア
 teamSize: 8
 category: Webサービス
 tech: [Ruby on Rails 7, Hotwire, PostgreSQL, Sidekiq, Redis, RSpec, AWS EC2, AWS RDS, Amazon SES, GitHub Actions]
-thumbnail: ../../assets/works/shift-attendance-saas.svg
-thumbnailAlt: 週ごとのシフト表に勤務時間の帯が並んだ図
+thumbnail: ../../assets/works/shift-attendance-saas.png
+thumbnailAlt: シフト・勤怠管理システムの画面と、希望シフトをスマートフォンから提出する店舗スタッフ
 ---
 
 ## 概要

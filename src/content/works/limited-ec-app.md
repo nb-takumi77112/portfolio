@@ -8,8 +8,8 @@ role: PM
 teamSize: 6
 category: モバイル
 tech: [Expo（React Native）, Next.js 14, TypeScript, Fastify, Prisma, PostgreSQL, Stripe, Gemini 2.5 Flash, AWS EC2, Amazon SNS, GitHub Actions, EAS Build]
-thumbnail: ../../assets/works/limited-ec-app.svg
-thumbnailAlt: スマートフォンの QR コードとレシートの審査を表した図
+thumbnail: ../../assets/works/limited-ec-app.png
+thumbnailAlt: 購入者限定 EC のアプリ画面（QR 読み取り・レシート撮影・限定グッズ一覧）と、レシート審査の管理画面
 order: 2
 ---
 

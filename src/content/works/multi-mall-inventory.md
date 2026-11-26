@@ -8,8 +8,8 @@ role: PM（設計・実装・デプロイを一人で担当）
 teamSize: 4
 category: 業務システム
 tech: [Laravel 13, PHP 8.3, League CSV, PhpSpreadsheet, Playwright, MySQL, AWS EC2, AWS RDS, Nginx, GitHub Actions, systemd]
-thumbnail: ../../assets/works/multi-mall-inventory.svg
-thumbnailAlt: 複数メーカーの在庫表を取り込み、2 つのモール向けに変換する流れを表した図
+thumbnail: ../../assets/works/multi-mall-inventory.png
+thumbnailAlt: 17社のメーカー在庫を取り込み、楽天市場・Yahoo!ショッピング向けに在庫を自動更新する管理システムのイメージ
 order: 3
 ---
 

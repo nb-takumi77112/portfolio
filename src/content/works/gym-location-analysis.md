@@ -8,8 +8,8 @@ role: PM
 teamSize: 7
 category: Webサービス
 tech: [Vue 3, TypeScript, Vite, Laravel 12, Go, MySQL, AWS EC2, Nginx, GitHub Actions, OpenAI API, e-Stat API, Google Maps API]
-thumbnail: ../../assets/works/gym-location-analysis.svg
-thumbnailAlt: 地図上の候補地を中心に、半径ごとの商圏と周辺施設を示した図
+thumbnail: ../../assets/works/gym-location-analysis.png
+thumbnailAlt: 商圏分析システムの画面。地図上に人口密度と競合ジムを重ね、AI で出店候補エリアを検索している
 order: 1
 ---
 

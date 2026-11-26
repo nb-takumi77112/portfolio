@@ -8,8 +8,8 @@ role: PL
 teamSize: 10
 category: API・基盤
 tech: [Node.js 20, TypeScript, NestJS, Socket.IO, PostgreSQL, Redis, React, AWS ECS Fargate, AWS ElastiCache, GitHub Actions]
-thumbnail: ../../assets/works/live-class-api.svg
-thumbnailAlt: ライブ配信の画面と、横に流れるチャットを表した図
+thumbnail: ../../assets/works/live-class-api.png
+thumbnailAlt: オンライン講座のライブ配信画面。ライブチャット・予約・出席状況・管理ダッシュボードが並ぶ
 ---
 
 ## 概要
