@@ -8,8 +8,8 @@ role: フルスタックエンジニア
 teamSize: 8
 category: 業務システム
 tech: [Laravel, Twig, Tailwind CSS, Vite, Laravel Sanctum, PAY.JP, AWS EC2, AWS RDS, Amazon SES, GitHub Actions]
-thumbnail: ../../assets/works/salon-ec-reservation.svg
-thumbnailAlt: 15分単位の予約枠と、EC の買い物・カード決済を表した図
+thumbnail: ../../assets/works/salon-ec-reservation.png
+thumbnailAlt: 美容サロンの店内に、予約の空き枠表・商品の購入・本部と店舗の構成・施術の申し込みを表すパネルが浮かぶイメージ
 ---
 
 ## 概要
