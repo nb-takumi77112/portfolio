@@ -8,8 +8,8 @@ role: バックエンドエンジニア
 teamSize: 3
 category: Webサービス
 tech: [Laravel 8, Laravel Sanctum, Stripe Connect, Vue 2, Bootstrap-Vue, MySQL]
-thumbnail: ../../assets/works/skill-matching-platform.svg
-thumbnailAlt: 依頼者と受注者を、資金を預かる決済がつなぐ様子を表した図
+thumbnail: ../../assets/works/skill-matching-platform.png
+thumbnailAlt: ゲームの依頼者と受注者をつなぐマッチング画面。評価付きのプロフィールと、取引を表す握手のアイコン
 ---
 
 ## 概要

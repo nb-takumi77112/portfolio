@@ -8,8 +8,8 @@ role: チームリーダー
 teamSize: 15
 category: 業務システム
 tech: [Next.js, TypeScript, FastAPI, Django, Docling, EasyOCR, Tesseract, Vercel, オンプレミス]
-thumbnail: ../../assets/works/document-ocr.svg
-thumbnailAlt: 紙の文書を読み取り、構造化したテキストに変換する流れを表した図
+thumbnail: ../../assets/works/document-ocr.png
+thumbnailAlt: PDF や画像の文書を読み取り、Markdown・テキスト・JSON に変換する流れを表したイメージ
 ---
 
 ## 概要

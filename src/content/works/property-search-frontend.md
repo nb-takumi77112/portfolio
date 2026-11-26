@@ -8,8 +8,8 @@ role: PL
 teamSize: 12
 category: Webサービス
 tech: [Next.js, React 18, TypeScript, Tailwind CSS, Zod, Mantine, TipTap, AWS Lambda, CloudFront, Cognito, ElastiCache Redis, Aurora PostgreSQL, Turborepo, pnpm, GitHub Actions]
-thumbnail: ../../assets/works/property-search-frontend.svg
-thumbnailAlt: オフィスビルと、検索条件・物件一覧の画面を表した図
+thumbnail: ../../assets/works/property-search-frontend.png
+thumbnailAlt: 事業用不動産の検索サイトの画面と、オフィス・店舗・物流施設など物件の種類を表したイメージ
 ---
 
 ## 概要

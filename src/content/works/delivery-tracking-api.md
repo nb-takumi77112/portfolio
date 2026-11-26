@@ -8,8 +8,8 @@ role: フルスタックエンジニア
 teamSize: 5
 category: API・基盤
 tech: [Go 1.22, chi, sqlc, PostgreSQL, Redis, Docker, Cloud Run, Pub/Sub, Cloud Monitoring, GitHub Actions]
-thumbnail: ../../assets/works/delivery-tracking-api.svg
-thumbnailAlt: 拠点を結ぶ配送ルートと、日別の集計グラフを表した図
+thumbnail: ../../assets/works/delivery-tracking-api.png
+thumbnailAlt: 配送状況トラッキング API の管理画面。荷物の状況、拠点ごと・日ごとの集計、拠点ネットワーク、イベント履歴が並ぶ
 ---
 
 ## 概要

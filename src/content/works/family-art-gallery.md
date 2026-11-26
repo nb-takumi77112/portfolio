@@ -8,8 +8,8 @@ role: フロントエンドエンジニア
 teamSize: 6
 category: Webサービス
 tech: [Vue 3, TypeScript, Pinia, Vite, Tailwind CSS, Laravel 9, PHP 8.0, MySQL 8, Cloud Storage, Cloud Run, Firebase Cloud Messaging, OpenAI API（GPT-3）, Square, Docker]
-thumbnail: ../../assets/works/family-art-gallery.svg
-thumbnailAlt: 額に入った子どもの絵と、AI の評価コメントを表した図
+thumbnail: ../../assets/works/family-art-gallery.png
+thumbnailAlt: 子どもの絵を家族で見ている様子と、作品ギャラリーの画面。AI の評価や家族での共有を表すアイコンが並ぶ
 ---
 
 ## 概要
