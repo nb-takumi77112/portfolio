@@ -38,7 +38,7 @@ const d = work.data;
         src={d.thumbnail}
         alt={d.thumbnailAlt}
         category={d.category}
-        sizes="(max-width: 72rem) 100vw, 1100px"
+        sizes="(max-width: 72rem) 100vw, 1072px"
         loading="eager"
       />
     </div>
@@ -100,8 +100,9 @@ const d = work.data;
     line-height: 1.7;
     color: var(--muted);
   }
+  /* サムネイルは本文の左右の端まで広げる */
   .cover {
-    max-width: 52rem;
+    width: 100%;
     border: 1px solid var(--line);
     border-radius: var(--radius);
     overflow: hidden;
