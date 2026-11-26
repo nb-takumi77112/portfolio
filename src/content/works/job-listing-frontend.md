@@ -8,8 +8,8 @@ role: バックエンドエンジニア
 teamSize: 8
 category: Webサービス
 tech: [Next.js, React, TypeScript, AWS RUM, Google Maps API, LINE SDK, SSO, Google Tag Manager, Google Analytics]
-thumbnail: ../../assets/works/job-listing-frontend.svg
-thumbnailAlt: 求人の検索結果一覧と、表示速度のメーターを表した図
+thumbnail: ../../assets/works/job-listing-frontend.png
+thumbnailAlt: 求人検索の画面を中心に、Next.js・SSR・SEO・外部サービス連携・表示速度の計測を表すパネルが並ぶイメージ
 ---
 
 ## 概要

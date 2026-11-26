@@ -8,8 +8,8 @@ role: 制作全般（単独）
 teamSize: 1
 category: Webサイト
 tech: [HTML5, CSS3, JavaScript, jQuery, Google Fonts, Google Tag Manager, Google Analytics]
-thumbnail: ../../assets/works/clinic-site.svg
-thumbnailAlt: 診療科目をカードで並べたクリニックのページを表した図
+thumbnail: ../../assets/works/clinic-site.png
+thumbnailAlt: クリニックの建物と、パソコン・スマートフォンで見る公式サイト、診療科目や送迎サービスを表すアイコン
 ---
 
 ## 概要

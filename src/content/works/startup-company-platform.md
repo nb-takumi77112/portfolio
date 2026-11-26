@@ -8,8 +8,8 @@ role: フルスタックエンジニア
 teamSize: 8
 category: Webサービス
 tech: [Next.js, React, TypeScript, Laravel, MariaDB, microCMS, AWS EC2, Cognito, Docker, Nginx]
-thumbnail: ../../assets/works/startup-company-platform.svg
-thumbnailAlt: 4種類の利用者がつながる様子と、イベント情報のカードを表した図
+thumbnail: ../../assets/works/startup-company-platform.png
+thumbnailAlt: 地域の街並みに、企業検索・ニュース・イベント情報と、利用者どうしのつながりを表すパネルが浮かぶイメージ
 ---
 
 ## 概要

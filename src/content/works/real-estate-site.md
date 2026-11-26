@@ -8,8 +8,8 @@ role: PL
 teamSize: 6
 category: Webサイト
 tech: [WordPress（カスタムテーマ）, HTML5, CSS3, JavaScript, jQuery, Slick Carousel, Google Tag Manager, Google Analytics, Google Ads, Schema.org（JSON-LD）]
-thumbnail: ../../assets/works/real-estate-site.svg
-thumbnailAlt: 物件の一覧と、種別・価格帯で絞り込む検索条件を表した図
+thumbnail: ../../assets/works/real-estate-site.png
+thumbnailAlt: 物件の種類・エリア・価格帯で絞り込む検索画面と、パソコン・スマートフォンで見る物件一覧
 ---
 
 ## 概要

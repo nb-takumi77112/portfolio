@@ -8,8 +8,8 @@ role: バックエンドエンジニア
 teamSize: 6
 category: Webサービス
 tech: [Laravel, Inertia.js, Vue, PrimeVue, Vite, Tailwind CSS, MySQL, MongoDB, Laravel Sanctum]
-thumbnail: ../../assets/works/matchmaking-service.svg
-thumbnailAlt: 2人のプロフィールがマッチングし、メッセージを交わす様子を表した図
+thumbnail: ../../assets/works/matchmaking-service.png
+thumbnailAlt: ハートを中心に、会員プロフィール・審査・検索・メッセージ・マッチングの流れを表すパネルが並ぶイメージ
 ---
 
 ## 概要

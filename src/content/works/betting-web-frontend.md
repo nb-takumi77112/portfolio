@@ -8,8 +8,8 @@ role: フロントエンドエンジニア
 teamSize: 15
 category: Webサービス
 tech: [Next.js, React, TypeScript, styled-components, TanStack Query, openapi-typescript, Jest, Storybook]
-thumbnail: ../../assets/works/betting-web-frontend.svg
-thumbnailAlt: 組み合わせを選ぶ投票画面と、投票券・チャージを表した図
+thumbnail: ../../assets/works/betting-web-frontend.png
+thumbnailAlt: 競輪のレース場面と、投票画面・投票カート・オッズ・チャージの画面を表したイメージ
 ---
 
 ## 概要
