@@ -88,15 +88,17 @@ const d = work.data;
   .back {
     font-size: 0.9375rem;
   }
+  /* タイトルだけ、画像と同じく本文の左右の端まで広げる（要約・本文は読みやすい幅のまま） */
   .head {
     display: grid;
     gap: 1rem;
-    max-width: var(--measure);
   }
   h1 {
     font-size: var(--step-4);
   }
   .lead {
+    /* 以前と同じ幅（本文の文字サイズで 38 文字分）。lead は文字が大きいので rem で指定する */
+    max-width: 38rem;
     font-size: var(--step-1);
     line-height: 1.7;
     color: var(--muted);
